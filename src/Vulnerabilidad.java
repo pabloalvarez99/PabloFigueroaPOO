@@ -1,0 +1,31 @@
+// Pablo Figueroa Alvarez
+// 20.261.584-8
+// I.T.I.
+// Clase que guarda info de las vulnerabilidades
+public class Vulnerabilidad {
+    private int puerto;
+    private String nombre;
+    private String descripcion;
+
+    public Vulnerabilidad(int puerto, String nombre, String descripcion) {
+        this.puerto = puerto;
+        this.nombre = nombre;
+        this.descripcion = descripcion;
+    }
+
+    public int getPuerto() {
+        return puerto;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public String getDescripcion() {
+        return descripcion;
+    }
+
+    public String toString() {
+        return "Puerto " + puerto + " - " + nombre + ": " + descripcion;
+    }
+}
